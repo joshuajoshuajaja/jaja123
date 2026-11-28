@@ -1,4 +1,4 @@
-probe run 2026-11-27T19:25:14+00:00
+probe run 2026-11-28T17:58:09+00:00
 what this GitHub Actions runner can reach
 
   football-data.co.uk      HTTP 200  text/csv
