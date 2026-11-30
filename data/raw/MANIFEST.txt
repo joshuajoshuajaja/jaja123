@@ -1,7 +1,7 @@
-last_run_utc: 2026-11-29T18:29:15+00:00
-matches_rows: 151308
+last_run_utc: 2026-11-30T23:05:57+00:00
+matches_rows: 151473
 divisions: 40
-date_range: 2012-03-02 .. 2026-11-27
+date_range: 2012-03-02 .. 2026-11-29
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -12,40 +12,40 @@ warnings: 3
 
 rows per division:
   USA: MLS                     6336
-  E1                           6276
-  E3                           6148
-  E2                           6099
-  EC                           6074
+  E1                           6288
+  E3                           6160
+  E2                           6111
+  EC                           6085
   BRA: Serie A                 5681
   ARG: Liga Profesional        5563
-  SP2                          5244
+  SP2                          5254
   MEX: Liga MX                 4812
   JAP: J1 League               4680
-  I2                           4518
+  I2                           4527
+  SP1                          4318
   ROM: Superliga               4310
-  SP1                          4309
-  I1                           4300
-  E0                           4290
+  I1                           4308
+  E0                           4300
   POL: Ekstraklasa             4215
   F2                           4047
-  F1                           3956
-  T1                           3808
+  F1                           3965
+  T1                           3815
   SWE: Allsvenskan             3616
   NOR: Eliteserien             3598
-  D2                           3474
-  P1                           3464
-  D1                           3456
+  D2                           3483
+  P1                           3471
+  D1                           3465
+  N1                           3418
   RUS: Premier League          3416
-  N1                           3409
-  B1                           3153
+  B1                           3162
   CHI: Super League            3048
   DEN: Superliga               3042
   SWI: Super League            2757
   IRE: Premier Division        2744
   FIN: Veikkausliiga           2723
   AUS: Bundesliga              2716
-  G1                           2704
-  SC0                          2542
+  G1                           2711
+  SC0                          2548
   SC1                          1969
   SC2                          1948
   SC3                          1941
