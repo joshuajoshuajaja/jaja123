@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-02T07:32:20+00:00
-matches_rows: 151567
+last_run_utc: 2026-12-03T12:16:12+00:00
+matches_rows: 151608
 divisions: 40
-date_range: 2012-03-02 .. 2026-11-30
+date_range: 2012-03-02 .. 2026-12-02
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -13,8 +13,8 @@ warnings: 3
 rows per division:
   USA: MLS                     6344
   E1                           6288
-  E3                           6160
-  E2                           6111
+  E3                           6171
+  E2                           6123
   EC                           6085
   BRA: Serie A                 5689
   ARG: Liga Profesional        5567
@@ -22,10 +22,10 @@ rows per division:
   MEX: Liga MX                 4816
   JAP: J1 League               4690
   I2                           4528
-  SP1                          4319
+  SP1                          4321
   ROM: Superliga               4318
   I1                           4310
-  E0                           4300
+  E0                           4309
   POL: Ekstraklasa             4224
   F2                           4047
   F1                           3965
@@ -45,8 +45,8 @@ rows per division:
   FIN: Veikkausliiga           2723
   AUS: Bundesliga              2722
   G1                           2711
-  SC0                          2548
-  SC1                          1969
+  SC0                          2554
+  SC1                          1970
   SC2                          1948
   SC3                          1941
   ARG: Copa De La Liga Profesional 920

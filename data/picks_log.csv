@@ -2051,3 +2051,5 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-02T07:36:11+00:00,2026-12-03T00:30:00+00:00,BRA: Serie A,Atletico Paranaense,Sao Paulo,Correct Score,1-0,0.12816,,,
 2026-12-02T07:36:11+00:00,2026-12-02T19:30:00+00:00,Premier League,Liverpool,Sunderland,Correct Score,2-0,0.12783,,,
 2026-12-02T07:36:11+00:00,2026-12-02T19:30:00+00:00,Premier League,Hull City,Nottingham Forest,Correct Score,1-1,0.12202,,,
+2026-12-03T12:19:46+00:00,2026-12-03T20:00:00+00:00,Premier League,Tottenham Hotspur,Fulham,1X2/Totals,Tottenham Hotspur,0.54624,1.84,betfair_ex_eu,0.00508
+2026-12-03T12:19:46+00:00,2026-12-03T20:00:00+00:00,Premier League,Tottenham Hotspur,Fulham,Correct Score,1-1,0.11543,,,
