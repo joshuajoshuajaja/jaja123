@@ -2053,3 +2053,14 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-02T07:36:11+00:00,2026-12-02T19:30:00+00:00,Premier League,Hull City,Nottingham Forest,Correct Score,1-1,0.12202,,,
 2026-12-03T12:19:46+00:00,2026-12-03T20:00:00+00:00,Premier League,Tottenham Hotspur,Fulham,1X2/Totals,Tottenham Hotspur,0.54624,1.84,betfair_ex_eu,0.00508
 2026-12-03T12:19:46+00:00,2026-12-03T20:00:00+00:00,Premier League,Tottenham Hotspur,Fulham,Correct Score,1-1,0.11543,,,
+2026-12-04T18:44:37+00:00,2026-12-04T19:30:00+00:00,Bundesliga,Bayern Munich,SC Paderborn,1X2/Totals,Over 3.5,0.61043,1.57,leovegas_se,-0.04163
+2026-12-04T18:44:37+00:00,2026-12-04T19:00:00+00:00,Eredivisie,SC Telstar,Groningen,1X2/Totals,Under 3.5,0.5701,1.7,onexbet,-0.03083
+2026-12-04T18:44:37+00:00,2026-12-04T20:00:00+00:00,La Liga,Alavés,Espanyol,1X2/Totals,Under 2.5,0.55332,1.8,matchbook,-0.00403
+2026-12-04T18:44:37+00:00,2026-12-04T19:45:00+00:00,Serie A,Bologna,AS Roma,1X2/Totals,Under 3,0.54993,1.77,coolbet,-0.02663
+2026-12-04T18:44:37+00:00,2026-12-04T20:15:00+00:00,Primeira Liga,Sporting Lisbon,CS Maritimo,1X2/Totals,Under 3.5,0.52829,1.8,tipico_de,-0.04908
+2026-12-04T18:44:37+00:00,2026-12-04T19:45:00+00:00,Ligue 1,Toulouse,Paris Saint Germain,1X2/Totals,Under 3.5,0.51079,1.96,onexbet,0.00115
+2026-12-04T18:44:37+00:00,2026-12-04T20:00:00+00:00,Championship,Sheffield United,West Ham United,1X2/Totals,Over 2.5,0.50266,1.93,pinnacle,-0.02987
+2026-12-04T18:44:37+00:00,2026-12-04T20:00:00+00:00,La Liga,Alavés,Espanyol,Correct Score,1-0,0.12609,,,
+2026-12-04T18:44:37+00:00,2026-12-04T20:15:00+00:00,Primeira Liga,Sporting Lisbon,CS Maritimo,Correct Score,2-0,0.12595,,,
+2026-12-04T18:44:37+00:00,2026-12-04T20:00:00+00:00,Championship,Sheffield United,West Ham United,Correct Score,1-1,0.12541,,,
+2026-12-04T18:44:37+00:00,2026-12-04T19:45:00+00:00,Serie A,Bologna,AS Roma,Correct Score,1-1,0.11731,,,
