@@ -2064,3 +2064,17 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-04T18:44:37+00:00,2026-12-04T20:15:00+00:00,Primeira Liga,Sporting Lisbon,CS Maritimo,Correct Score,2-0,0.12595,,,
 2026-12-04T18:44:37+00:00,2026-12-04T20:00:00+00:00,Championship,Sheffield United,West Ham United,Correct Score,1-1,0.12541,,,
 2026-12-04T18:44:37+00:00,2026-12-04T19:45:00+00:00,Serie A,Bologna,AS Roma,Correct Score,1-1,0.11731,,,
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Paris FC,Le Mans FC,1X2/Totals,Paris FC,0.66858,1.5,leovegas_se,0.00287
+2026-12-05T18:39:46+00:00,2026-12-05T20:30:00+00:00,Primeira Liga,Braga,Arouca,1X2/Totals,Braga,0.62519,1.56,betfair_ex_eu,-0.02471
+2026-12-05T18:39:46+00:00,2026-12-05T20:00:00+00:00,Premier League,Brentford,Manchester City,1X2/Totals,Over 2.5,0.63953,1.51,betsson,-0.0343
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,AS Monaco,Angers,1X2/Totals,Over 2.5,0.62137,1.55,betsson,-0.03687
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Serie A,Napoli,Lecce,1X2/Totals,Over 2.5,0.6113,1.66,onexbet,0.01476
+2026-12-05T18:39:46+00:00,2026-12-05T20:00:00+00:00,La Liga,Barcelona,Celta Vigo,1X2/Totals,Under 4.5,0.60388,1.68,onexbet,0.01452
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,RC Lens,Le Havre,1X2/Totals,Under 3.5,0.57946,1.75,coolbet,0.01406
+2026-12-05T18:39:46+00:00,2026-12-05T20:00:00+00:00,Eredivisie,Fortuna Sittard,FC Zwolle,1X2/Totals,Over 2.5,0.56917,1.7,onexbet,-0.03241
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Strasbourg,Lorient,1X2/Totals,Under 2.5,0.52978,1.86,onexbet,-0.01461
+2026-12-05T18:39:46+00:00,2026-12-05T19:00:00+00:00,Eredivisie,AZ Alkmaar,PSV Eindhoven,1X2/Totals,Over 3.5,0.51007,1.92,pinnacle,-0.02067
+2026-12-05T18:39:46+00:00,2026-12-05T20:30:00+00:00,Primeira Liga,Braga,Arouca,Correct Score,1-0,0.13455,,,
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,AS Monaco,Angers,Correct Score,2-0,0.12971,,,
+2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Strasbourg,Lorient,Correct Score,1-1,0.12622,,,
+2026-12-05T18:39:46+00:00,2026-12-05T20:00:00+00:00,Eredivisie,Fortuna Sittard,FC Zwolle,Correct Score,1-1,0.11907,,,
