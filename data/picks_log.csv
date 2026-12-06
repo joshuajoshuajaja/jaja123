@@ -2078,3 +2078,11 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,AS Monaco,Angers,Correct Score,2-0,0.12971,,,
 2026-12-05T18:39:46+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Strasbourg,Lorient,Correct Score,1-1,0.12622,,,
 2026-12-05T18:39:46+00:00,2026-12-05T20:00:00+00:00,Eredivisie,Fortuna Sittard,FC Zwolle,Correct Score,1-1,0.11907,,,
+2026-12-06T18:33:11+00:00,2026-12-06T20:00:00+00:00,La Liga,Atlético Madrid,Real Betis,1X2/Totals,Atlético Madrid,0.6407,1.62,williamhill,0.03794
+2026-12-06T18:33:11+00:00,2026-12-06T19:45:00+00:00,Ligue 1,Marseille,Nice,1X2/Totals,Under 3.5,0.6125,1.7,onexbet,0.04124
+2026-12-06T18:33:11+00:00,2026-12-06T19:45:00+00:00,Serie A,AC Milan,Parma,1X2/Totals,Under 3.5,0.60176,1.65,onexbet,-0.0071
+2026-12-06T18:33:11+00:00,2026-12-06T20:30:00+00:00,Primeira Liga,Famalicão,Académico de Viseu,1X2/Totals,Under 2.5,0.52917,1.83,gtbets,-0.03162
+2026-12-06T18:33:11+00:00,2026-12-06T19:45:00+00:00,Serie A,AC Milan,Parma,Correct Score,2-0,0.13734,,,
+2026-12-06T18:33:11+00:00,2026-12-06T20:30:00+00:00,Primeira Liga,Famalicão,Académico de Viseu,Correct Score,1-0,0.12599,,,
+2026-12-06T18:33:11+00:00,2026-12-06T19:45:00+00:00,Ligue 1,Marseille,Nice,Correct Score,1-1,0.10802,,,
+2026-12-06T18:33:11+00:00,2026-12-06T20:00:00+00:00,La Liga,Atlético Madrid,Real Betis,Correct Score,2-0,0.10203,,,
