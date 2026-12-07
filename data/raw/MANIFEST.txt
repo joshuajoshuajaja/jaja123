@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-06T18:30:19+00:00
-matches_rows: 151624
+last_run_utc: 2026-12-07T23:33:20+00:00
+matches_rows: 151787
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-04
+date_range: 2012-03-02 .. 2026-12-07
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -12,30 +12,30 @@ warnings: 3
 
 rows per division:
   USA: MLS                     6347
-  E1                           6288
-  E3                           6171
-  E2                           6123
-  EC                           6085
+  E1                           6300
+  E3                           6173
+  E2                           6124
+  EC                           6093
   BRA: Serie A                 5699
   ARG: Liga Profesional        5567
-  SP2                          5255
+  SP2                          5266
   MEX: Liga MX                 4818
   JAP: J1 League               4690
-  I2                           4528
-  SP1                          4321
+  I2                           4538
+  SP1                          4331
+  I1                           4320
+  E0                           4320
   ROM: Superliga               4318
-  E0                           4310
-  I1                           4310
   POL: Ekstraklasa             4224
-  F2                           4047
-  F1                           3965
-  T1                           3817
+  F2                           4056
+  F1                           3974
+  T1                           3826
   SWE: Allsvenskan             3624
   NOR: Eliteserien             3606
-  D2                           3483
-  P1                           3473
-  D1                           3465
-  N1                           3418
+  D2                           3492
+  P1                           3482
+  D1                           3474
+  N1                           3426
   RUS: Premier League          3416
   B1                           3162
   CHI: Super League            3048
@@ -44,10 +44,10 @@ rows per division:
   IRE: Premier Division        2744
   FIN: Veikkausliiga           2723
   AUS: Bundesliga              2722
-  G1                           2711
-  SC0                          2554
-  SC1                          1970
-  SC2                          1948
-  SC3                          1941
+  G1                           2717
+  SC0                          2560
+  SC1                          1975
+  SC2                          1953
+  SC3                          1946
   ARG: Copa De La Liga Profesional 920
   SWI: Challenge League        2
