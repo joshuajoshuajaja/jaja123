@@ -1,5 +1,5 @@
-last_run_utc: 2026-12-08T01:11:39+00:00
-matches_rows: 151787
+last_run_utc: 2026-12-08T21:43:18+00:00
+matches_rows: 151848
 divisions: 40
 date_range: 2012-03-02 .. 2026-12-07
 clubelo: no
@@ -11,39 +11,39 @@ warnings: 3
   - understat returned nothing - status counts {200: 78}
 
 rows per division:
-  USA: MLS                     6347
+  USA: MLS                     6351
   E1                           6300
   E3                           6173
   E2                           6124
   EC                           6093
   BRA: Serie A                 5699
-  ARG: Liga Profesional        5567
+  ARG: Liga Profesional        5569
   SP2                          5266
-  MEX: Liga MX                 4818
-  JAP: J1 League               4690
+  MEX: Liga MX                 4820
+  JAP: J1 League               4700
   I2                           4538
   SP1                          4331
-  I1                           4320
+  ROM: Superliga               4326
   E0                           4320
-  ROM: Superliga               4318
-  POL: Ekstraklasa             4224
+  I1                           4320
+  POL: Ekstraklasa             4233
   F2                           4056
   F1                           3974
   T1                           3826
   SWE: Allsvenskan             3624
-  NOR: Eliteserien             3606
+  NOR: Eliteserien             3614
   D2                           3492
   P1                           3482
   D1                           3474
   N1                           3426
   RUS: Premier League          3416
   B1                           3162
+  DEN: Superliga               3054
   CHI: Super League            3048
-  DEN: Superliga               3048
-  SWI: Super League            2763
+  SWI: Super League            2769
   IRE: Premier Division        2744
+  AUS: Bundesliga              2728
   FIN: Veikkausliiga           2723
-  AUS: Bundesliga              2722
   G1                           2717
   SC0                          2560
   SC1                          1975
