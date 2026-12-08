@@ -1,4 +1,4 @@
-last_run_utc: 2026-12-08T22:02:10+00:00
+last_run_utc: 2026-12-08T22:15:33+00:00
 matches_rows: 151848
 divisions: 40
 date_range: 2012-03-02 .. 2026-12-07
