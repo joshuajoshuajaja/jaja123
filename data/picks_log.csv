@@ -2086,3 +2086,44 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-06T18:33:11+00:00,2026-12-06T20:30:00+00:00,Primeira Liga,Famalicão,Académico de Viseu,Correct Score,1-0,0.12599,,,
 2026-12-06T18:33:11+00:00,2026-12-06T19:45:00+00:00,Ligue 1,Marseille,Nice,Correct Score,1-1,0.10802,,,
 2026-12-06T18:33:11+00:00,2026-12-06T20:00:00+00:00,La Liga,Atlético Madrid,Real Betis,Correct Score,2-0,0.10203,,,
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Bayer Leverkusen,Besiktas JK,1X2/Totals,Bayer Leverkusen,0.6616,1.52,coolbet,0.00563
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Brighton and Hove Albion,AS Monaco,1X2/Totals,Brighton and Hove Albion,0.6555,1.51,unibet_nl,-0.0102
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,FC Iberia 1999,Red Star Belgrade,1X2/Totals,Red Star Belgrade,0.65139,1.53,onexbet,-0.00337
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,Riga FC,Atalanta BC,1X2/Totals,Atalanta BC,0.64037,1.55,onexbet,-0.00743
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,NK Celje,Olympiakos Piraeus,1X2/Totals,Olympiakos Piraeus,0.6321,1.57,matchbook,-0.0076
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,PFC Levski Sofia,Lillestrom,1X2/Totals,PFC Levski Sofia,0.56108,1.79,betfair_ex_eu,0.00434
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,KF Egnatia,FK Kauno Žalgiris,1X2/Totals,KF Egnatia,0.54331,1.84,onexbet,-0.0003
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,SC Freiburg,Panathinaikos FC,1X2/Totals,SC Freiburg,0.54158,1.82,betfair_ex_eu,-0.01432
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,AC Milan,Sunderland,1X2/Totals,AC Milan,0.54088,1.85,betfair_ex_eu,0.00062
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,Trabzonspor,FK Jablonec,1X2/Totals,Over 2.5,0.63453,1.5,betsson,-0.04821
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Hearts,FK Borac Banja Luka,1X2/Totals,Over 2.5,0.63453,1.5,betsson,-0.04821
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Sint Truiden,Ajax,1X2/Totals,Over 2.5,0.63453,1.5,betsson,-0.04821
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Salzburg,Sparta Prague,1X2/Totals,Over 2.5,0.62707,1.53,betsson,-0.04059
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Omonoia FC,Celtic,1X2/Totals,Over 2.5,0.60884,1.58,betsson,-0.03803
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Jagiellonia Białystok,Crystal Palace,1X2/Totals,Over 2.5,0.60725,1.58,betsson,-0.04054
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Anderlecht,TSG Hoffenheim,1X2/Totals,Under 3.5,0.58749,1.67,onexbet,-0.0189
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,AGF Aarhus,FC Twente Enschede,1X2/Totals,Over 2.5,0.58735,1.68,matchbook,-0.01326
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Benfica,OFI Crete,1X2/Totals,Over 3.5,0.58373,1.69,onexbet,-0.01349
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,Lincoln Red Imps FC,FC Midtjylland,1X2/Totals,Over 3,0.57657,1.64,betonlineag,-0.05443
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,League One,Leicester City,Sheffield Wednesday,1X2/Totals,Under 3.5,0.57446,1.64,marathonbet,-0.05788
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Rennes,Dinamo Zagreb,1X2/Totals,Over 2.5,0.57418,1.7,onexbet,-0.0239
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,AZ Alkmaar,SK Sturm Graz,1X2/Totals,Under 3.5,0.57313,1.71,matchbook,-0.01995
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,SK Brann,SC Braga,1X2/Totals,Over 2.5,0.57279,1.74,matchbook,-0.00334
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,FC Copenhagen,FC Lugano,1X2/Totals,Over 2.5,0.56177,1.76,matchbook,-0.01128
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,Getafe,Inter Club d'Escaldes,1X2/Totals,Over 2.5,0.55966,1.79,matchbook,0.00179
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,FC Thun,Gent,1X2/Totals,Over 2.5,0.55966,1.73,onexbet,-0.03179
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Lech Poznań,Ferencváros TC,1X2/Totals,Over 2.5,0.55802,1.78,matchbook,-0.00673
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,KuPS Kuopio,PFC CSKA Sofia,1X2/Totals,Over 2.5,0.55344,1.75,coolbet,-0.03147
+2026-12-10T02:22:20+00:00,2026-12-10T15:30:00+00:00,Conference League,FC Kairat,Universitatea Craiova,1X2/Totals,Under 2.5,0.55031,1.77,onexbet,-0.02595
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Hapoel Be'er Sheva,Juventus,1X2/Totals,Under 3.5,0.53968,1.8,onexbet,-0.02857
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Hajduk Split,FC Nordsjaelland,1X2/Totals,Over 2.5,0.53737,1.83,matchbook,-0.0166
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Real Sociedad,Torreense,1X2/Totals,Over 3.5,0.53543,1.79,leovegas_se,-0.04159
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,FC Ararat-Armenia,NEC Nijmegen,1X2/Totals,Under 3.5,0.53214,1.85,leovegas_se,-0.01554
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Europa League,Marseille,Celta Vigo,1X2/Totals,Under 2.75,0.52637,1.85,pinnacle,-0.02622
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Lyon,Union Saint-Gilloise,1X2/Totals,Over 2.5,0.51738,1.94,matchbook,0.00372
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Bournemouth,Viktoria Plzeň,1X2/Totals,Under 3.5,0.51646,1.93,matchbook,-0.00323
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Mjällby AIF,Pafos FC,1X2/Totals,Under 2.5,0.5007,1.97,matchbook,-0.01361
+2026-12-10T02:22:20+00:00,2026-12-10T17:45:00+00:00,Conference League,Getafe,Inter Club d'Escaldes,Correct Score,2-0,0.16304,,,
+2026-12-10T02:22:20+00:00,2026-12-10T15:30:00+00:00,Conference League,FC Kairat,Universitatea Craiova,Correct Score,1-1,0.13382,,,
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Mjällby AIF,Pafos FC,Correct Score,1-1,0.12862,,,
+2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Lyon,Union Saint-Gilloise,Correct Score,1-1,0.12601,,,
