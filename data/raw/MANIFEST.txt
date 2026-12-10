@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-08T23:01:48+00:00
-matches_rows: 151848
+last_run_utc: 2026-12-10T00:34:31+00:00
+matches_rows: 151886
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-07
+date_range: 2012-03-02 .. 2026-12-09
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -12,17 +12,17 @@ warnings: 3
 
 rows per division:
   USA: MLS                     6351
-  E1                           6300
+  E1                           6312
   E3                           6173
   E2                           6124
-  EC                           6093
+  EC                           6105
   BRA: Serie A                 5699
   ARG: Liga Profesional        5569
-  SP2                          5266
+  SP2                          5269
   MEX: Liga MX                 4820
   JAP: J1 League               4700
-  I2                           4538
-  SP1                          4331
+  I2                           4548
+  SP1                          4332
   ROM: Superliga               4326
   E0                           4320
   I1                           4320
