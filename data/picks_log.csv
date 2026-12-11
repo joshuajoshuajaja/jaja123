@@ -2127,3 +2127,13 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-10T02:22:20+00:00,2026-12-10T15:30:00+00:00,Conference League,FC Kairat,Universitatea Craiova,Correct Score,1-1,0.13382,,,
 2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Conference League,Mjällby AIF,Pafos FC,Correct Score,1-1,0.12862,,,
 2026-12-10T02:22:20+00:00,2026-12-10T20:00:00+00:00,Europa League,Lyon,Union Saint-Gilloise,Correct Score,1-1,0.12601,,,
+2026-12-11T03:03:39+00:00,2026-12-11T19:45:00+00:00,Serie A,Udinese,Frosinone,1X2/Totals,Over 2.5,0.64066,1.51,betsson,-0.0326
+2026-12-11T03:03:39+00:00,2026-12-11T19:30:00+00:00,La Liga 2,Almería,Albacete,1X2/Totals,Over 2.5,0.5666,1.74,onexbet,-0.01412
+2026-12-11T03:03:39+00:00,2026-12-11T19:45:00+00:00,Ligue 1,Auxerre,Toulouse,1X2/Totals,Over 2.5,0.54543,1.84,onexbet,0.00358
+2026-12-11T03:03:39+00:00,2026-12-11T19:30:00+00:00,Bundesliga,Hamburger SV,FC Schalke 04,1X2/Totals,Over 2.5,0.53987,1.84,onexbet,-0.00663
+2026-12-11T03:03:39+00:00,2026-12-11T20:00:00+00:00,La Liga,Elche CF,Sevilla,1X2/Totals,Under 2.5,0.50831,1.98,matchbook,0.00646
+2026-12-11T03:03:39+00:00,2026-12-11T20:00:00+00:00,Championship,Bolton Wanderers,Wrexham AFC,1X2/Totals,Over 2.5,0.50727,1.93,matchbook,-0.02098
+2026-12-11T03:03:39+00:00,2026-12-11T20:00:00+00:00,Championship,Bolton Wanderers,Wrexham AFC,Correct Score,1-1,0.12579,,,
+2026-12-11T03:03:39+00:00,2026-12-11T19:30:00+00:00,Bundesliga,Hamburger SV,FC Schalke 04,Correct Score,1-1,0.1243,,,
+2026-12-11T03:03:39+00:00,2026-12-11T20:00:00+00:00,La Liga,Elche CF,Sevilla,Correct Score,1-1,0.12068,,,
+2026-12-11T03:03:39+00:00,2026-12-11T19:45:00+00:00,Ligue 1,Auxerre,Toulouse,Correct Score,1-1,0.11155,,,
