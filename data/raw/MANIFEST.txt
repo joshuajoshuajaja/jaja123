@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-11T03:00:45+00:00
-matches_rows: 151886
+last_run_utc: 2026-12-12T03:00:40+00:00
+matches_rows: 151887
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-09
+date_range: 2012-03-02 .. 2026-12-11
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -19,7 +19,7 @@ rows per division:
   BRA: Serie A                 5699
   ARG: Liga Profesional        5569
   SP2                          5269
-  MEX: Liga MX                 4820
+  MEX: Liga MX                 4821
   JAP: J1 League               4700
   I2                           4548
   SP1                          4332

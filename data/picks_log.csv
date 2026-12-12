@@ -2137,3 +2137,61 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-11T03:03:39+00:00,2026-12-11T19:30:00+00:00,Bundesliga,Hamburger SV,FC Schalke 04,Correct Score,1-1,0.1243,,,
 2026-12-11T03:03:39+00:00,2026-12-11T20:00:00+00:00,La Liga,Elche CF,Sevilla,Correct Score,1-1,0.12068,,,
 2026-12-11T03:03:39+00:00,2026-12-11T19:45:00+00:00,Ligue 1,Auxerre,Toulouse,Correct Score,1-1,0.11155,,,
+2026-12-12T03:04:39+00:00,2026-12-12T16:15:00+00:00,Ligue 1,Paris Saint Germain,Paris FC,1X2/Totals,Paris Saint Germain,0.6637,1.52,onexbet,0.00882
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Bradford City,Wimbledon,1X2/Totals,Bradford City,0.66043,1.5,unibet_nl,-0.00936
+2026-12-12T03:04:39+00:00,2026-12-12T20:00:00+00:00,La Liga,Real Betis,Real Racing Club de Santander,1X2/Totals,Real Betis,0.65906,1.52,betfair_ex_eu,0.00177
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Wolverhampton Wanderers,Millwall,1X2/Totals,Wolverhampton Wanderers,0.64842,1.56,leovegas_se,0.01154
+2026-12-12T03:04:39+00:00,2026-12-12T12:30:00+00:00,Championship,Preston North End,Middlesbrough,1X2/Totals,Middlesbrough,0.64246,1.57,matchbook,0.00866
+2026-12-12T03:04:39+00:00,2026-12-12T12:30:00+00:00,Championship,Queens Park Rangers,Watford,1X2/Totals,Queens Park Rangers,0.63242,1.61,leovegas_se,0.0182
+2026-12-12T03:04:39+00:00,2026-12-12T14:30:00+00:00,Bundesliga,Borussia Dortmund,Augsburg,1X2/Totals,Borussia Dortmund,0.62932,1.59,betfair_ex_eu,0.00062
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Oxford United,Blackpool,1X2/Totals,Oxford United,0.62487,1.56,unibet_nl,-0.0252
+2026-12-12T03:04:39+00:00,2026-12-12T19:45:00+00:00,Serie A,Como,Bologna,1X2/Totals,Como,0.60838,1.66,betfair_ex_eu,0.00991
+2026-12-12T03:04:39+00:00,2026-12-12T20:00:00+00:00,La Liga 2,Las Palmas,Celta Fortuna,1X2/Totals,Las Palmas,0.60301,1.62,onexbet,-0.02312
+2026-12-12T03:04:39+00:00,2026-12-12T17:30:00+00:00,Premier League,Manchester City,Chelsea,1X2/Totals,Manchester City,0.59959,1.67,betfair_ex_eu,0.00132
+2026-12-12T03:04:39+00:00,2026-12-12T12:30:00+00:00,League One,Burton Albion,Reading,1X2/Totals,Reading,0.58225,1.7,sport888,-0.01017
+2026-12-12T03:04:39+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Brest,Troyes,1X2/Totals,Brest,0.53996,1.87,leovegas_se,0.00972
+2026-12-12T03:04:39+00:00,2026-12-12T12:30:00+00:00,League One,Stevenage,Stockport County FC,1X2/Totals,Stockport County FC,0.53694,1.83,unibet_nl,-0.0174
+2026-12-12T03:04:39+00:00,2026-12-12T14:30:00+00:00,Bundesliga,1. FC Köln,RB Leipzig,1X2/Totals,RB Leipzig,0.52596,1.95,onexbet,0.02563
+2026-12-12T03:04:39+00:00,2026-12-12T18:30:00+00:00,Serie B,Sampdoria,Vicenza,1X2/Totals,Sampdoria,0.51515,1.86,onexbet,-0.04182
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,West Ham United,Bristol City,1X2/Totals,Over 2.5,0.62757,1.53,betsson,-0.03981
+2026-12-12T03:04:39+00:00,2026-12-12T15:15:00+00:00,La Liga,Villarreal,Rayo Vallecano,1X2/Totals,Over 2.5,0.62272,1.59,matchbook,-0.00988
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Doncaster Rovers,Bromley FC,1X2/Totals,Under 3.5,0.62234,1.52,marathonbet,-0.05405
+2026-12-12T03:04:39+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Nice,RC Lens,1X2/Totals,Under 3.5,0.61726,1.56,marathonbet,-0.03707
+2026-12-12T03:04:39+00:00,2026-12-12T17:30:00+00:00,La Liga,Málaga,Barcelona,1X2/Totals,Over 3.5,0.61475,1.63,matchbook,0.00204
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Luton,Wigan Athletic,1X2/Totals,Over 2.5,0.60706,1.55,betsson,-0.05905
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Huddersfield Town,Leyton Orient,1X2/Totals,Over 2.5,0.60036,1.55,leovegas_se,-0.06944
+2026-12-12T03:04:39+00:00,2026-12-12T15:15:00+00:00,La Liga 2,Cádiz CF,Sabadell FC,1X2/Totals,Under 2.5,0.59531,1.63,onexbet,-0.02965
+2026-12-12T03:04:39+00:00,2026-12-12T14:30:00+00:00,Bundesliga,SC Paderborn,Elversberg,1X2/Totals,Under 3.5,0.58129,1.72,onexbet,-0.00017
+2026-12-12T03:04:39+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Angers,Strasbourg,1X2/Totals,Over 2.5,0.57688,1.71,onexbet,-0.01353
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Mansfield Town,Wycombe Wanderers,1X2/Totals,Over 2.5,0.57367,1.65,betsson,-0.05344
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Sheffield United,Burnley,1X2/Totals,Over 2.5,0.56756,1.72,leovegas_se,-0.0238
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Premier League,Ipswich Town,Newcastle United,1X2/Totals,Over 2.5,0.5658,1.77,coolbet,0.00147
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Milton Keynes Dons,Cambridge United,1X2/Totals,Over 2.5,0.55462,1.71,leovegas_se,-0.0516
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Peterborough United,Barnsley,1X2/Totals,Under 3.5,0.55373,1.71,leovegas_se,-0.05312
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Premier League,Liverpool,Leeds United,1X2/Totals,Over 2.5,0.55009,1.81,onexbet,-0.00433
+2026-12-12T03:04:39+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Le Havre,Le Mans FC,1X2/Totals,Over 2.5,0.54973,1.81,onexbet,-0.00498
+2026-12-12T03:04:39+00:00,2026-12-12T16:15:00+00:00,Serie B,Cesena FC,Palermo,1X2/Totals,Under 3,0.54747,1.73,coolbet,-0.05287
+2026-12-12T03:04:39+00:00,2026-12-12T14:00:00+00:00,Serie A,Cagliari,Venezia,1X2/Totals,Under 2.5,0.54348,1.82,leovegas_se,-0.01087
+2026-12-12T03:04:39+00:00,2026-12-12T10:30:00+00:00,Super Lig,Erzurum BB,Kasimpasa SK,1X2/Totals,Under 2.5,0.53983,1.8,onexbet,-0.0283
+2026-12-12T03:04:39+00:00,2026-12-12T13:00:00+00:00,La Liga 2,Leganés,AD Ceuta FC,1X2/Totals,Over 2.5,0.53778,1.82,unibet_nl,-0.02123
+2026-12-12T03:04:39+00:00,2026-12-12T12:30:00+00:00,Championship,Stoke City,West Bromwich Albion,1X2/Totals,Under 2.5,0.53736,1.84,pinnacle,-0.01126
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Premier League,Fulham,Brentford,1X2/Totals,Over 2.5,0.53443,1.88,matchbook,0.00473
+2026-12-12T03:04:39+00:00,2026-12-12T17:30:00+00:00,Bundesliga,Borussia Monchengladbach,Eintracht Frankfurt,1X2/Totals,Over 3.25,0.53434,1.82,pinnacle,-0.0275
+2026-12-12T03:04:39+00:00,2026-12-12T14:00:00+00:00,Serie B,Pisa,Ascoli,1X2/Totals,Over 2.5,0.53319,1.79,leovegas_se,-0.04559
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Portsmouth,Birmingham City,1X2/Totals,Over 2.25,0.53284,1.83,pinnacle,-0.0249
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,League One,Notts County,Plymouth Argyle,1X2/Totals,Over 2.5,0.52837,1.82,pinnacle,-0.03836
+2026-12-12T03:04:39+00:00,2026-12-12T17:00:00+00:00,Serie A,Lecce,Sassuolo,1X2/Totals,Over 2.5,0.5272,1.87,matchbook,-0.01414
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Cardiff City,Southampton,1X2/Totals,Under 3.5,0.5237,1.94,pinnacle,0.01598
+2026-12-12T03:04:39+00:00,2026-12-12T14:00:00+00:00,Serie B,Mantova,Benevento,1X2/Totals,Over 2.5,0.52207,1.77,leovegas_se,-0.07594
+2026-12-12T03:04:39+00:00,2026-12-12T14:00:00+00:00,Serie B,Juve Stabia,Padova,1X2/Totals,Under 2.5,0.51462,1.94,marathonbet,-0.00164
+2026-12-12T03:04:39+00:00,2026-12-12T14:30:00+00:00,Bundesliga,VfB Stuttgart,Union Berlin,1X2/Totals,Under 3.5,0.51337,1.93,matchbook,-0.00919
+2026-12-12T03:04:39+00:00,2026-12-12T17:30:00+00:00,La Liga 2,Oviedo,Real Sociedad B,1X2/Totals,Over 2.5,0.51009,1.88,onexbet,-0.04103
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Blackburn Rovers,Derby County,1X2/Totals,Over 2.5,0.505,1.92,leovegas_se,-0.0304
+2026-12-12T03:04:39+00:00,2026-12-12T13:00:00+00:00,Super Lig,Alanyaspor,Samsunspor,1X2/Totals,Under 2.5,0.50422,1.94,onexbet,-0.02181
+2026-12-12T03:04:39+00:00,2026-12-12T13:00:00+00:00,La Liga,Levante,Alavés,1X2/Totals,Under 2.5,0.50148,2.02,matchbook,0.013
+2026-12-12T03:04:39+00:00,2026-12-12T15:00:00+00:00,Championship,Charlton Athletic,Swansea City,1X2/Totals,Over 2.5,0.5,1.92,pinnacle,-0.04
+2026-12-12T03:04:39+00:00,2026-12-12T16:00:00+00:00,Super Lig,Eyüpspor,Galatasaray,1X2/Totals,Over 3.5,0.5,1.89,onexbet,-0.055
+2026-12-12T03:04:39+00:00,2026-12-12T10:30:00+00:00,Super Lig,Erzurum BB,Kasimpasa SK,Correct Score,1-1,0.13824,,,
+2026-12-12T03:04:39+00:00,2026-12-12T15:15:00+00:00,La Liga 2,Cádiz CF,Sabadell FC,Correct Score,1-1,0.13479,,,
+2026-12-12T03:04:39+00:00,2026-12-12T14:00:00+00:00,Serie A,Cagliari,Venezia,Correct Score,1-1,0.13427,,,
+2026-12-12T03:04:39+00:00,2026-12-12T13:00:00+00:00,Super Lig,Alanyaspor,Samsunspor,Correct Score,1-1,0.13333,,,
