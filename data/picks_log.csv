@@ -2229,3 +2229,12 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-13T02:17:10+00:00,2026-12-13T14:00:00+00:00,Serie B,Virtus Entella,Arezzo,Correct Score,1-0,0.13929,,,
 2026-12-13T02:17:10+00:00,2026-12-13T14:00:00+00:00,Premier League,Sunderland,Nottingham Forest,Correct Score,0-1,0.13477,,,
 2026-12-13T02:17:10+00:00,2026-12-13T14:00:00+00:00,Ligue 1,Lorient,Lille,Correct Score,1-1,0.13213,,,
+2026-12-14T02:11:25+00:00,2026-12-14T20:00:00+00:00,Premier League,Hull City,Tottenham Hotspur,1X2/Totals,Tottenham Hotspur,0.53276,1.89,betfair_ex_eu,0.00691
+2026-12-14T02:11:25+00:00,2026-12-14T17:30:00+00:00,Serie A,Atalanta BC,Genoa,1X2/Totals,Over 2.5,0.56363,1.76,onexbet,-0.00802
+2026-12-14T02:11:25+00:00,2026-12-14T19:45:00+00:00,Serie A,Juventus,Monza,1X2/Totals,Over 2.5,0.56177,1.76,onexbet,-0.01128
+2026-12-14T02:11:25+00:00,2026-12-14T20:00:00+00:00,La Liga,Espanyol,Celta Vigo,1X2/Totals,Under 2.5,0.54721,1.81,onexbet,-0.00956
+2026-12-14T02:11:25+00:00,2026-12-14T19:30:00+00:00,La Liga 2,CD Eldense,Andorra CF,1X2/Totals,Over 2.5,0.51548,1.87,onexbet,-0.03604
+2026-12-14T02:11:25+00:00,2026-12-14T20:00:00+00:00,La Liga,Espanyol,Celta Vigo,Correct Score,1-1,0.13076,,,
+2026-12-14T02:11:25+00:00,2026-12-14T19:45:00+00:00,Serie A,Juventus,Monza,Correct Score,2-0,0.12696,,,
+2026-12-14T02:11:25+00:00,2026-12-14T19:30:00+00:00,La Liga 2,CD Eldense,Andorra CF,Correct Score,1-1,0.12316,,,
+2026-12-14T02:11:25+00:00,2026-12-14T20:00:00+00:00,Premier League,Hull City,Tottenham Hotspur,Correct Score,1-1,0.11817,,,
