@@ -1,5 +1,5 @@
-last_run_utc: 2026-12-15T07:17:57+00:00
-matches_rows: 152070
+last_run_utc: 2026-12-16T04:38:58+00:00
+matches_rows: 152120
 divisions: 40
 date_range: 2012-03-02 .. 2026-12-14
 clubelo: no
@@ -11,27 +11,27 @@ warnings: 3
   - understat returned nothing - status counts {200: 78}
 
 rows per division:
-  USA: MLS                     6351
+  USA: MLS                     6353
   E1                           6324
   E3                           6185
   E2                           6136
   EC                           6105
   BRA: Serie A                 5699
-  ARG: Liga Profesional        5569
+  ARG: Liga Profesional        5570
   SP2                          5280
-  MEX: Liga MX                 4821
-  JAP: J1 League               4700
+  MEX: Liga MX                 4822
+  JAP: J1 League               4710
   I2                           4558
   SP1                          4342
-  I1                           4330
+  ROM: Superliga               4333
   E0                           4330
-  ROM: Superliga               4326
-  POL: Ekstraklasa             4233
+  I1                           4330
+  POL: Ekstraklasa             4242
   F2                           4065
   F1                           3983
   T1                           3835
   SWE: Allsvenskan             3624
-  NOR: Eliteserien             3614
+  NOR: Eliteserien             3622
   D2                           3501
   P1                           3491
   D1                           3483
@@ -40,9 +40,9 @@ rows per division:
   B1                           3171
   DEN: Superliga               3054
   CHI: Super League            3048
-  SWI: Super League            2769
+  SWI: Super League            2775
   IRE: Premier Division        2744
-  AUS: Bundesliga              2728
+  AUS: Bundesliga              2734
   G1                           2724
   FIN: Veikkausliiga           2723
   SC0                          2564

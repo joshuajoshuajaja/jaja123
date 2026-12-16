@@ -2244,3 +2244,9 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-15T07:21:58+00:00,2026-12-15T19:45:00+00:00,League One,Peterborough United,Notts County,Correct Score,1-1,0.12513,,,
 2026-12-15T07:21:58+00:00,2026-12-15T19:45:00+00:00,League One,Doncaster Rovers,Oxford United,Correct Score,1-1,0.11529,,,
 2026-12-15T07:21:58+00:00,2026-12-15T19:45:00+00:00,League One,Barnsley,Milton Keynes Dons,Correct Score,1-1,0.09963,,,
+2026-12-16T04:42:40+00:00,2026-12-16T17:00:00+00:00,Super League Greece,Atromitos Athens,AEK Athens,1X2/Totals,AEK Athens,0.65435,1.5,betfair_ex_eu,-0.01847
+2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Gamba Osaka,Kashiwa Reysol,1X2/Totals,Over 2.5,0.58979,1.7,matchbook,0.00265
+2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Kashima Antlers,FC Machida Zelvia,1X2/Totals,Over 2.25,0.53214,1.82,pinnacle,-0.0315
+2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Kashima Antlers,FC Machida Zelvia,Correct Score,1-1,0.12712,,,
+2026-12-16T04:42:40+00:00,2026-12-16T17:00:00+00:00,Super League Greece,Atromitos Athens,AEK Athens,Correct Score,0-2,0.11747,,,
+2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Gamba Osaka,Kashiwa Reysol,Correct Score,1-1,0.10624,,,
