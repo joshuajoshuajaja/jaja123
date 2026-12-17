@@ -1,10 +1,7 @@
-NHL BOARD  Thu 17 Dec SGT  |  4 games
+NHL BOARD  Fri 18 Dec SGT  |  8 games
 
 *1) SAFEST GOALSCORER PARLAY (4 legs)*
-- Macklin Celebrini (SJS) vs VGK  @ 2.40  [38%]  Thu 11:00 SGT
-- Bo Horvat (NYI) vs COL  @ 3.10  [30%]  Thu 10:00 SGT
-Combined odds ~7.4 | our chance ~11.4%
-(only 2 strong legs available, target was 4)
+No parlay today - fewer than 2 picks cleared the STRONG bar.
 
 *2) VALUE GOALSCORER PARLAY (4 legs)*
 No parlay today - fewer than 2 picks cleared the STRONG bar.
@@ -12,6 +9,9 @@ No parlay today - fewer than 2 picks cleared the STRONG bar.
 *3) MONEYLINE PARLAY (strong favourites)*
 No parlay today - fewer than 2 picks cleared the STRONG bar.
 
-Track record so far: Goalscorer legs 128/347 | Moneyline legs 81/123
+NOTES:
+! History looks thin (players 0, teams 0) - NHL stats API may have failed.
+
+Track record so far: Goalscorer legs 128/349 | Moneyline legs 81/123
 
 Odds are the best price found across US books - check your own bookmaker before betting. Check lineups/scratches before puck drop. [x%] = our blended chance for that leg.
