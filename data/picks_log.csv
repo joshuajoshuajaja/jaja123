@@ -2250,3 +2250,25 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Kashima Antlers,FC Machida Zelvia,Correct Score,1-1,0.12712,,,
 2026-12-16T04:42:40+00:00,2026-12-16T17:00:00+00:00,Super League Greece,Atromitos Athens,AEK Athens,Correct Score,0-2,0.11747,,,
 2026-12-16T04:42:40+00:00,2026-12-16T10:00:00+00:00,JAP: J1 League,Gamba Osaka,Kashiwa Reysol,Correct Score,1-1,0.10624,,,
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Midtjylland,Hajduk Split,1X2/Totals,FC Midtjylland,0.65384,1.56,betfair_ex_eu,0.01999
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Ajax,Getafe,1X2/Totals,Over 2.5,0.6634,1.54,marathonbet,0.02163
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,PFC CSKA Sofia,FC Thun,1X2/Totals,Over 2.5,0.6518,1.62,onexbet,0.05591
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Kauno Žalgiris,SC Freiburg,1X2/Totals,Under 3.5,0.6386,1.61,onexbet,0.02814
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Lugano,Sint Truiden,1X2/Totals,Over 2.5,0.6204,1.56,leovegas_se,-0.03218
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Inter Club d'Escaldes,AGF Aarhus,1X2/Totals,Over 2.5,0.61891,1.61,matchbook,-0.00355
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Borac Banja Luka,Riga FC,1X2/Totals,Under 3.5,0.60649,1.63,matchbook,-0.01141
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Gent,SK Brann,1X2/Totals,Over 2.5,0.60067,1.64,matchbook,-0.01489
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Pafos FC,Hearts,1X2/Totals,Under 3.5,0.60036,1.64,onexbet,-0.01541
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Red Star Belgrade,Trabzonspor,1X2/Totals,Over 2.5,0.59856,1.66,matchbook,-0.00639
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Jablonec,FC Iberia 1999,1X2/Totals,Over 2.5,0.58342,1.73,matchbook,0.00931
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,SC Braga,KF Egnatia,1X2/Totals,Under 3.5,0.57047,1.71,coolbet,-0.02449
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Panathinaikos FC,Brighton and Hove Albion,1X2/Totals,Over 2.5,0.56314,1.78,coolbet,0.00239
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Nordsjaelland,KuPS Kuopio,1X2/Totals,Over 3.5,0.54044,1.9,coolbet,0.02684
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Atalanta BC,Mjällby AIF,1X2/Totals,Over 3.5,0.52905,1.88,pinnacle,-0.00539
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Twente Enschede,FC Kairat,1X2/Totals,Over 3.5,0.51861,1.96,matchbook,0.01647
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,AS Monaco,Lincoln Red Imps FC,1X2/Totals,Under 4.75,0.51478,1.79,pinnacle,-0.07854
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Universitatea Craiova,FC Copenhagen,1X2/Totals,Under 2.5,0.50354,1.98,matchbook,-0.00299
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Kauno Žalgiris,SC Freiburg,Correct Score,0-2,0.16539,,,
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Jablonec,FC Iberia 1999,Correct Score,2-0,0.13163,,,
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Universitatea Craiova,FC Copenhagen,Correct Score,1-1,0.12868,,,
+2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Nordsjaelland,KuPS Kuopio,Correct Score,3-0,0.1268,,,

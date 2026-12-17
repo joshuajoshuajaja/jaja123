@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-16T04:38:58+00:00
-matches_rows: 152120
+last_run_utc: 2026-12-17T16:15:57+00:00
+matches_rows: 152128
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-14
+date_range: 2012-03-02 .. 2026-12-16
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -13,8 +13,8 @@ warnings: 3
 rows per division:
   USA: MLS                     6353
   E1                           6324
-  E3                           6185
-  E2                           6136
+  E3                           6186
+  E2                           6139
   EC                           6105
   BRA: Serie A                 5699
   ARG: Liga Profesional        5570
@@ -43,11 +43,11 @@ rows per division:
   SWI: Super League            2775
   IRE: Premier Division        2744
   AUS: Bundesliga              2734
-  G1                           2724
+  G1                           2725
   FIN: Veikkausliiga           2723
   SC0                          2564
-  SC1                          1980
-  SC2                          1958
-  SC3                          1950
+  SC1                          1981
+  SC2                          1959
+  SC3                          1951
   ARG: Copa De La Liga Profesional 920
   SWI: Challenge League        2
