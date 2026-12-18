@@ -2272,3 +2272,11 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FK Jablonec,FC Iberia 1999,Correct Score,2-0,0.13163,,,
 2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,Universitatea Craiova,FC Copenhagen,Correct Score,1-1,0.12868,,,
 2026-12-17T16:19:51+00:00,2026-12-17T20:00:00+00:00,Conference League,FC Nordsjaelland,KuPS Kuopio,Correct Score,3-0,0.1268,,,
+2026-12-18T16:05:44+00:00,2026-12-18T19:30:00+00:00,Bundesliga,Bayern Munich,Werder Bremen,1X2/Totals,Under 4.5,0.60775,1.66,onexbet,0.00886
+2026-12-18T16:05:44+00:00,2026-12-18T19:45:00+00:00,League One,Cambridge United,Stevenage,1X2/Totals,Under 2.5,0.57844,1.64,leovegas_se,-0.05136
+2026-12-18T16:05:44+00:00,2026-12-18T19:45:00+00:00,Serie A,Lecce,Inter Milan,1X2/Totals,Under 3.5,0.56264,1.85,coolbet,0.04088
+2026-12-18T16:05:44+00:00,2026-12-18T17:30:00+00:00,Serie A,Frosinone,Lazio,1X2/Totals,Under 3.5,0.51254,1.94,matchbook,-0.00568
+2026-12-18T16:05:44+00:00,2026-12-18T19:45:00+00:00,League One,Cambridge United,Stevenage,Correct Score,1-1,0.13115,,,
+2026-12-18T16:05:44+00:00,2026-12-18T19:45:00+00:00,Serie A,Lecce,Inter Milan,Correct Score,0-2,0.11881,,,
+2026-12-18T16:05:44+00:00,2026-12-18T17:30:00+00:00,Serie A,Frosinone,Lazio,Correct Score,1-1,0.09081,,,
+2026-12-18T16:05:44+00:00,2026-12-18T19:30:00+00:00,Bundesliga,Bayern Munich,Werder Bremen,Correct Score,3-1,0.08168,,,

@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-17T16:15:57+00:00
-matches_rows: 152128
+last_run_utc: 2026-12-18T16:02:52+00:00
+matches_rows: 152132
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-16
+date_range: 2012-03-02 .. 2026-12-17
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -20,13 +20,13 @@ rows per division:
   ARG: Liga Profesional        5570
   SP2                          5280
   MEX: Liga MX                 4822
-  JAP: J1 League               4710
+  JAP: J1 League               4712
   I2                           4558
   SP1                          4342
   ROM: Superliga               4333
   E0                           4330
   I1                           4330
-  POL: Ekstraklasa             4242
+  POL: Ekstraklasa             4244
   F2                           4065
   F1                           3983
   T1                           3835
