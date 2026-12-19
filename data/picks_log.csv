@@ -2280,3 +2280,15 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-18T16:05:44+00:00,2026-12-18T19:45:00+00:00,Serie A,Lecce,Inter Milan,Correct Score,0-2,0.11881,,,
 2026-12-18T16:05:44+00:00,2026-12-18T17:30:00+00:00,Serie A,Frosinone,Lazio,Correct Score,1-1,0.09081,,,
 2026-12-18T16:05:44+00:00,2026-12-18T19:30:00+00:00,Bundesliga,Bayern Munich,Werder Bremen,Correct Score,3-1,0.08168,,,
+2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,Super League Greece,Asteras Tripolis,PAOK Thessaloniki,1X2/Totals,PAOK Thessaloniki,0.61137,1.62,coolbet,-0.00958
+2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,Premier League,Liverpool,Tottenham Hotspur,1X2/Totals,Over 2.5,0.58927,1.68,matchbook,-0.01002
+2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,La Liga,CA Osasuna,Villarreal,1X2/Totals,Over 2.5,0.57367,1.78,betonlineag,0.02114
+2026-12-19T15:23:45+00:00,2026-12-19T19:45:00+00:00,Serie A,AS Roma,Juventus,1X2/Totals,Over 2.5,0.56384,1.77,matchbook,-0.00201
+2026-12-19T15:23:45+00:00,2026-12-19T17:00:00+00:00,Serie A,AC Milan,Como,1X2/Totals,Over 2.5,0.54655,1.83,onexbet,0.00018
+2026-12-19T15:23:45+00:00,2026-12-19T18:00:00+00:00,Super League Greece,AE Kifisia FC,Atromitos Athens,1X2/Totals,Over 2.25,0.53483,1.74,betonlineag,-0.06939
+2026-12-19T15:23:45+00:00,2026-12-19T20:00:00+00:00,La Liga,Barcelona,Real Sociedad,1X2/Totals,Over 4.25,0.53147,1.8,pinnacle,-0.04335
+2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,Bundesliga,RB Leipzig,Borussia Dortmund,1X2/Totals,Under 3.5,0.5204,1.92,onexbet,-0.00083
+2026-12-19T15:23:45+00:00,2026-12-19T18:00:00+00:00,Super League Greece,AE Kifisia FC,Atromitos Athens,Correct Score,1-1,0.14705,,,
+2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,Super League Greece,Asteras Tripolis,PAOK Thessaloniki,Correct Score,1-1,0.12233,,,
+2026-12-19T15:23:45+00:00,2026-12-19T17:00:00+00:00,Serie A,AC Milan,Como,Correct Score,1-1,0.12153,,,
+2026-12-19T15:23:45+00:00,2026-12-19T19:45:00+00:00,Serie A,AS Roma,Juventus,Correct Score,1-1,0.11622,,,
