@@ -2292,3 +2292,17 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-19T15:23:45+00:00,2026-12-19T17:30:00+00:00,Super League Greece,Asteras Tripolis,PAOK Thessaloniki,Correct Score,1-1,0.12233,,,
 2026-12-19T15:23:45+00:00,2026-12-19T17:00:00+00:00,Serie A,AC Milan,Como,Correct Score,1-1,0.12153,,,
 2026-12-19T15:23:45+00:00,2026-12-19T19:45:00+00:00,Serie A,AS Roma,Juventus,Correct Score,1-1,0.11622,,,
+2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,Super League Greece,Aris Thessaloniki,AEK Athens,1X2/Totals,AEK Athens,0.56144,1.79,unibet_nl,0.00498
+2026-12-20T15:35:30+00:00,2026-12-20T16:30:00+00:00,Super League Greece,OFI Crete,Kalamata FC,1X2/Totals,OFI Crete,0.54207,1.82,unibet_nl,-0.01344
+2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,La Liga,Alavés,Elche CF,1X2/Totals,Alavés,0.53221,1.88,betfair_ex_eu,0.00055
+2026-12-20T15:35:30+00:00,2026-12-20T16:30:00+00:00,Premier League,Arsenal,Manchester United,1X2/Totals,Over 2.5,0.62704,1.55,mybookieag,-0.02808
+2026-12-20T15:35:30+00:00,2026-12-20T17:00:00+00:00,Serie A,Genoa,Udinese,1X2/Totals,Under 2.5,0.59511,1.67,onexbet,-0.00617
+2026-12-20T15:35:30+00:00,2026-12-20T18:30:00+00:00,Bundesliga,FC Schalke 04,Borussia Monchengladbach,1X2/Totals,Over 2.5,0.59497,1.67,onexbet,-0.00641
+2026-12-20T15:35:30+00:00,2026-12-20T19:45:00+00:00,Serie A,Atalanta BC,Napoli,1X2/Totals,Under 3.5,0.57185,1.76,onexbet,0.00645
+2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,La Liga,Getafe,Levante,1X2/Totals,Over 2,0.56684,1.7,coolbet,-0.03636
+2026-12-20T15:35:30+00:00,2026-12-20T16:30:00+00:00,Bundesliga,Union Berlin,TSG Hoffenheim,1X2/Totals,Under 3.5,0.55485,1.75,onexbet,-0.02901
+2026-12-20T15:35:30+00:00,2026-12-20T20:00:00+00:00,La Liga,Deportivo La Coruña,Real Madrid,1X2/Totals,Over 3.5,0.51401,1.95,matchbook,0.00232
+2026-12-20T15:35:30+00:00,2026-12-20T17:00:00+00:00,Serie A,Genoa,Udinese,Correct Score,1-1,0.13552,,,
+2026-12-20T15:35:30+00:00,2026-12-20T16:30:00+00:00,Super League Greece,OFI Crete,Kalamata FC,Correct Score,1-1,0.13124,,,
+2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,La Liga,Getafe,Levante,Correct Score,1-1,0.13043,,,
+2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,Super League Greece,Aris Thessaloniki,AEK Athens,Correct Score,1-1,0.13001,,,
