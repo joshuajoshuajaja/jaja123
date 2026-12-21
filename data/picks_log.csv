@@ -2306,3 +2306,7 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-20T15:35:30+00:00,2026-12-20T16:30:00+00:00,Super League Greece,OFI Crete,Kalamata FC,Correct Score,1-1,0.13124,,,
 2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,La Liga,Getafe,Levante,Correct Score,1-1,0.13043,,,
 2026-12-20T15:35:30+00:00,2026-12-20T17:30:00+00:00,Super League Greece,Aris Thessaloniki,AEK Athens,Correct Score,1-1,0.13001,,,
+2026-12-21T19:43:29+00:00,2026-12-21T20:00:00+00:00,Premier League,Chelsea,Aston Villa,1X2/Totals,Over 2.5,0.62468,1.65,onexbet,0.03071
+2026-12-21T19:43:29+00:00,2026-12-21T20:00:00+00:00,La Liga,Athletic Bilbao,Real Betis,1X2/Totals,Under 3.5,0.60149,1.66,onexbet,-0.00152
+2026-12-21T19:43:29+00:00,2026-12-21T20:00:00+00:00,La Liga,Athletic Bilbao,Real Betis,Correct Score,1-1,0.10857,,,
+2026-12-21T19:43:29+00:00,2026-12-21T20:00:00+00:00,Premier League,Chelsea,Aston Villa,Correct Score,1-1,0.10395,,,
