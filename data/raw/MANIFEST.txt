@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-21T19:39:50+00:00
-matches_rows: 152132
+last_run_utc: 2026-12-22T17:22:32+00:00
+matches_rows: 152335
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-17
+date_range: 2012-03-02 .. 2026-12-21
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -11,43 +11,43 @@ warnings: 3
   - understat returned nothing - status counts {200: 78}
 
 rows per division:
-  USA: MLS                     6353
-  E1                           6324
-  E3                           6186
-  E2                           6139
-  EC                           6105
+  USA: MLS                     6354
+  E1                           6336
+  E3                           6198
+  E2                           6151
+  EC                           6117
   BRA: Serie A                 5699
   ARG: Liga Profesional        5570
-  SP2                          5280
+  SP2                          5291
   MEX: Liga MX                 4822
-  JAP: J1 League               4712
-  I2                           4558
-  SP1                          4342
-  ROM: Superliga               4333
-  E0                           4330
-  I1                           4330
+  JAP: J1 League               4722
+  I2                           4568
+  SP1                          4352
+  ROM: Superliga               4341
+  E0                           4340
+  I1                           4340
   POL: Ekstraklasa             4244
   F2                           4065
   F1                           3983
-  T1                           3835
+  T1                           3844
   SWE: Allsvenskan             3624
   NOR: Eliteserien             3622
-  D2                           3501
-  P1                           3491
-  D1                           3483
-  N1                           3434
+  D2                           3510
+  P1                           3498
+  D1                           3492
+  N1                           3443
   RUS: Premier League          3416
-  B1                           3171
+  B1                           3180
   DEN: Superliga               3054
   CHI: Super League            3048
-  SWI: Super League            2775
+  SWI: Super League            2780
   IRE: Premier Division        2744
   AUS: Bundesliga              2734
-  G1                           2725
+  G1                           2732
   FIN: Veikkausliiga           2723
-  SC0                          2564
-  SC1                          1981
-  SC2                          1959
-  SC3                          1951
+  SC0                          2570
+  SC1                          1986
+  SC2                          1964
+  SC3                          1956
   ARG: Copa De La Liga Profesional 920
   SWI: Challenge League        2
