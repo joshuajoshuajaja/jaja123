@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-26T16:00:10+00:00
-matches_rows: 152345
+last_run_utc: 2026-12-27T16:47:01+00:00
+matches_rows: 152356
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-23
+date_range: 2012-03-02 .. 2026-12-26
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -15,7 +15,7 @@ rows per division:
   E1                           6336
   E3                           6198
   E2                           6152
-  EC                           6117
+  EC                           6128
   BRA: Serie A                 5699
   ARG: Liga Profesional        5570
   SP2                          5291
