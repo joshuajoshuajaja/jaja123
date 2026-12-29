@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-28T21:56:36+00:00
-matches_rows: 152356
+last_run_utc: 2026-12-29T17:42:01+00:00
+matches_rows: 152449
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-26
+date_range: 2012-03-02 .. 2026-12-28
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -12,19 +12,19 @@ warnings: 3
 
 rows per division:
   USA: MLS                     6354
-  E1                           6336
-  E3                           6198
-  E2                           6152
-  EC                           6128
+  E1                           6348
+  E3                           6210
+  E2                           6164
+  EC                           6137
   BRA: Serie A                 5699
   ARG: Liga Profesional        5570
   SP2                          5291
   MEX: Liga MX                 4822
   JAP: J1 League               4722
-  I2                           4568
+  I2                           4578
   SP1                          4352
+  E0                           4350
   ROM: Superliga               4341
-  E0                           4340
   I1                           4340
   POL: Ekstraklasa             4244
   F2                           4065
@@ -33,11 +33,11 @@ rows per division:
   SWE: Allsvenskan             3624
   NOR: Eliteserien             3622
   D2                           3510
-  P1                           3500
+  P1                           3504
   D1                           3492
   N1                           3443
   RUS: Premier League          3416
-  B1                           3180
+  B1                           3189
   DEN: Superliga               3054
   CHI: Super League            3048
   SWI: Super League            2780
@@ -45,9 +45,9 @@ rows per division:
   AUS: Bundesliga              2734
   G1                           2733
   FIN: Veikkausliiga           2723
-  SC0                          2570
-  SC1                          1988
-  SC2                          1966
-  SC3                          1958
+  SC0                          2576
+  SC1                          1991
+  SC2                          1969
+  SC3                          1961
   ARG: Copa De La Liga Profesional 920
   SWI: Challenge League        2
