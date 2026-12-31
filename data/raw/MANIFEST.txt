@@ -1,7 +1,7 @@
-last_run_utc: 2026-12-30T21:16:09+00:00
-matches_rows: 152449
+last_run_utc: 2026-12-31T17:41:21+00:00
+matches_rows: 152507
 divisions: 40
-date_range: 2012-03-02 .. 2026-12-28
+date_range: 2012-03-02 .. 2026-12-30
 clubelo: no
 xg_matches: 0
 odds: yes
@@ -11,19 +11,19 @@ warnings: 3
   - understat returned nothing - status counts {200: 78}
 
 rows per division:
+  E1                           6360
   USA: MLS                     6354
-  E1                           6348
-  E3                           6210
-  E2                           6164
-  EC                           6137
+  E3                           6222
+  E2                           6176
+  EC                           6140
   BRA: Serie A                 5699
   ARG: Liga Profesional        5570
   SP2                          5291
   MEX: Liga MX                 4822
   JAP: J1 League               4722
   I2                           4578
+  E0                           4360
   SP1                          4352
-  E0                           4350
   ROM: Superliga               4341
   I1                           4340
   POL: Ekstraklasa             4244
@@ -33,7 +33,7 @@ rows per division:
   SWE: Allsvenskan             3624
   NOR: Eliteserien             3622
   D2                           3510
-  P1                           3504
+  P1                           3507
   D1                           3492
   N1                           3443
   RUS: Premier League          3416
@@ -45,7 +45,7 @@ rows per division:
   AUS: Bundesliga              2734
   G1                           2733
   FIN: Veikkausliiga           2723
-  SC0                          2576
+  SC0                          2582
   SC1                          1991
   SC2                          1969
   SC3                          1961
