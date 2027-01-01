@@ -2339,3 +2339,5 @@ logged_utc,kickoff,league,home,away,market,pick,model_prob,price_taken,bookie,ed
 2026-12-29T17:45:19+00:00,2026-12-29T19:45:00+00:00,Championship,Derby County,Sheffield United,Correct Score,1-1,0.12643,,,
 2026-12-29T17:45:19+00:00,2026-12-29T19:45:00+00:00,Championship,Millwall,Portsmouth,Correct Score,1-1,0.12492,,,
 2026-12-29T17:45:19+00:00,2026-12-29T19:30:00+00:00,Premier League,Hull City,Leeds United,Correct Score,0-1,0.12402,,,
+2027-01-01T17:58:25+00:00,2027-01-01T20:00:00+00:00,Premier League,Leeds United,Everton,1X2/Totals,Under 2.5,0.5604,1.77,betanysports,-0.0081
+2027-01-01T17:58:25+00:00,2027-01-01T20:00:00+00:00,Premier League,Leeds United,Everton,Correct Score,1-0,0.13251,,,
